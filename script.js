@@ -1,7 +1,7 @@
 const QUIZ_NAME = "薬学的有害事象等防止加算クイズ";
 
 // 既存クイズと同じ Apps Script のウェブアプリURL
-const WEB_APP_URL = "https://script.google.com/macros/s/AKfycbxCGQdVIRdGYjocIAdfrMA_gUYtxovXCQBj41DBKXuUZTP7BKx5z0YVRRHIheU5RTI/exec";
+const WEB_APP_URL = "https://script.google.com/macros/s/AKfycbxCGQdVIRdGYjocIAdfrMA_gUYtxovXCQBj4IDBKXuUZTP7BKx5z0YVRRHIheUsRTI/exec";
 
 const answerKeys = [["ニ", "901", "なし"], ["ロ", "902", "なし"], ["ハ", "903", "なし"], ["イ", "905", "1004"], ["算定なし", "なし", "なし"], ["ニ", "904", "なし"], ["イ", "902", "1002"], ["イ", "907", "1003"], ["算定なし", "なし", "なし"], ["ニ", "906", "なし"], ["ハ", "902", "なし"], ["算定なし", "なし", "なし"], ["算定なし", "なし", "なし"], ["イ", "901", "1006"], ["ロ", "903", "なし"]];
 
